@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>NexusAI Chat</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="chat.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- Sidebar -->
+<aside class="sidebar">
+
+<h2 class="logo">NexusAI</h2>
+
+<button class="new-chat">+ New Chat</button>
+
+<div class="menu">
+<button class="home-btn" onclick="goHome()">Home</button>
+<button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+</aside>
+
+
+<!-- Chat Area -->
+<main class="chat-area">
+
+<div id="chat-window" class="chat-window">
+
+<!-- AI Message Example -->
+<div class="message ai">
+Hello 👋 I am NexusAI. 
+<br>How can I help you today?
+</div>
+
+</div>
+
+
+<div class="input-container">
+  <input type="text" id="user-input" placeholder="Ask NexusAI anything...">
+  <div class="button-group">
+<label for="file-upload" class="icon-btn">
+<i class="fa-solid fa-paperclip"></i>
+</label>
+
+<input type="file" id="file-upload" accept="image/*,video/*" hidden>
+
+<button onclick="startVoice()" class="icon-btn">
+<i class="fa-solid fa-microphone"></i>
+</button>
+
+<button id="send-btn">
+<i class="fa-solid fa-paper-plane"></i>
+</button>
+
+</div>
+  </div>
+
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+/* 1. Sabse pehle poori screen ko center karein */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* Horizontally center */
+    align-items: center;     /* Vertically center */
+    background: #0b0e29;     /* Screenshot jaisa dark background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+/* 2. Card ki styling (Screenshot ke hisaab se) */
+.signup-card {
+    width: 400px;
+    background: #1e1e3b;     /* Card ka dark color */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.signup-card h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+/* 3. Inputs aur Labels */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.05); /* Transparent look */
+    color: white;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box; /* Isse padding width se bahar nahi jayegi */
+}
+
+/* 4. Button (Screenshot wala Blue color) */
+.signup-btn {
+    width: 100%;
+    padding: 14px;
+    background: #38bdf8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+/* 5. Footer Text */
+.footer-text {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+.footer-text a {
+    color: #38bdf8;
+    text-decoration: none;
+}
